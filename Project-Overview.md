@@ -26,7 +26,7 @@ Hardware is already available.
 
 ## Open Source Projects Used
 
-No additional open source projects beyond base Yocto/Buildroot packages are planned. Waveshare reference documentation may be consulted for SPI initialization sequences but no external code will be included directly.
+No additional open source projects beyond base Yocto/Buildroot packages are planned. Waveshare reference documentation or [Waveshare Git](https://github.com/waveshareteam/e-Paper) may be consulted for SPI initialization sequences but no external code will be included directly.
 
 ## Previously Discussed Course Content
 
