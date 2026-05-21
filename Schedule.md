@@ -10,8 +10,6 @@ This page is a template for final project related scheduling tasks
 
 ## Project Backlog
 
-## Project Backlog
-
 Target Milestone | Status | Owner | Issue Link
 -- | -- | -- | --
 Sprint 1 | ❌ | reboot-required | [Hardware Setup & Buildroot Base Image](https://github.com/reboot-required/cirthfb-yocto/issues/1)
@@ -31,3 +29,22 @@ Sprint 3 | 🔴 | reboot-required | [Device Tree Overlay Recipe](https://github.
 Sprint 3 | 🔴 | reboot-required | [Systemd Service Recipe](https://github.com/reboot-required/cirthfb-yocto/issues/8)
 Sprint 3 | 🔴 | reboot-required | [Image Recipe & End-to-End Test](https://github.com/reboot-required/cirthfb-yocto/issues/9)
 Sprint 3 | 🔴 | reboot-required | [Documentation & README](https://github.com/reboot-required/cirthfb-yocto/issues/10)
+
+## Blockers
+
+| Blocked Ticket | Blocked By |
+|---|---|
+| SPI Communication | Kernel Module Skeleton |
+| Static Bitmap Rendering | SPI Communication |
+| Kernel Debugging & Validation | Static Bitmap Rendering |
+| Framebuffer Subsystem Integration | Static Bitmap Rendering |
+| Device Tree Overlay | SPI Communication |
+| Userspace Daemon cirthfbd | Framebuffer Subsystem Integration |
+| Text Rendering | Userspace Daemon cirthfbd |
+| Out-of-Tree Module Structure Cleanup | Framebuffer Subsystem Integration |
+| Yocto Environment Setup | Sprint 2 complete |
+| meta-cirthfb Layer | Yocto Environment Setup |
+| Kernel Module Recipe | meta-cirthfb Layer + Out-of-Tree Module Structure Cleanup |
+| Device Tree Overlay Recipe | meta-cirthfb Layer + Device Tree Overlay |
+| cirthfbd Systemd Service Recipe | meta-cirthfb Layer + Userspace Daemon cirthfbd |
+| Documentation & README | Image Recipe & End-to-End Test |
