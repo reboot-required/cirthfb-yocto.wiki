@@ -58,4 +58,4 @@ Kernel module (`cirthfb.ko`) and userspace daemon (`cirthfbd`) source will be ho
 
 Schedule wiki page: `https://github.com/reboot-required/cirthfb-yocto/wiki/Schedule`
 
-Backlog view: `https://github.com/users/reboot-required/projects/1/views/1`
+Backlog view: `https://github.com/users/reboot-required/projects/1`
