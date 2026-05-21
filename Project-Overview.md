@@ -32,9 +32,10 @@ No additional open source projects beyond base Yocto/Buildroot packages are plan
 
 The following topics covered in lectures and assignments will be applied in this project:
 
-- **Kernel Modules**
-- **Makefiles**
-- **Kernel Debugging**
+- **Yocto Basics**: Baseline build configuration.
+- **Kernel Modules**: Out-of-tree kernel module compilation, integration, and target initialization sequences.
+- **Makefiles**: Kbuild-compatible Makefile for out-of-tree module build.
+- **Kernel Debugging**: inspection throughout driver development for validation and troubleshooting.
 
 ## New Content
 
@@ -56,7 +57,11 @@ Yocto repository (including `meta-cirthfb` layer) will be hosted at `https://git
 
 Kernel module (`cirthfb.ko`) and userspace daemon (`cirthfbd`) source will be hosted at `https://github.com/reboot-required/cirthfb`
 
-## External Pages
+## Group Overview (Developers)
+
+[reboot-required](https://github.com/reboot-required)
+
+## Schedule Pages
 
 Schedule wiki page: `https://github.com/reboot-required/cirthfb-yocto/wiki/Schedule`
 
