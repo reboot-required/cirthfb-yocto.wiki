@@ -22,6 +22,8 @@ The project uses **Yocto** (Poky, with `meta-raspberrypi`) as the primary build 
 
 The Raspberry Pi Zero 2W is supported via the [`meta-raspberrypi`](https://git.yoctoproject.org/meta-raspberrypi) Yocto layer. Waveshare display documentation and reference schematics are available at [Waveshare Wiki — 2.13inch e-Paper HAT](https://www.waveshare.com/wiki/2.13inch_e-Paper_HAT).
 
+Hardware is already available.
+
 ## Open Source Projects Used
 
 No additional open source projects beyond base Yocto/Buildroot packages are planned. Waveshare reference documentation may be consulted for SPI initialization sequences but no external code will be included directly.
