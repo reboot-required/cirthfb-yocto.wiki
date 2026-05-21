@@ -2,6 +2,8 @@
 
 **cirthfb** is a Linux framebuffer driver for the Waveshare 2.13" e-ink display HAT (V4), targeting the Raspberry Pi Zero 2W. The project implements a custom out-of-tree kernel module exposing a standard Linux framebuffer interface (`/dev/fb`), a userspace daemon reading system metrics, and a minimal Yocto image that loads everything automatically on boot.
 
+Headless embedded systems give little visibility into their own state. cirthfb addresses this by implementing a custom Linux framebuffer driver for a low-power e-ink display, exposing live system metrics through the standard /dev/fb interface, packaged as a fully reproducible Yocto image for the Raspberry Pi Zero 2W.
+
 **Goals:**
 - Write a real Linux device driver using the SPI subsystem and framebuffer framework
 - Package the driver and daemon as a custom Yocto layer (`meta-cirthfb`)
