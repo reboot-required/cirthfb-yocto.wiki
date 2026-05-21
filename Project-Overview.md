@@ -63,6 +63,6 @@ Kernel module (`cirthfb.ko`) and userspace daemon (`cirthfbd`) source will be ho
 
 ## Schedule Pages
 
-Schedule wiki page: `https://github.com/reboot-required/cirthfb-yocto/wiki/Schedule`
+[Schedule wiki page](https://github.com/reboot-required/cirthfb-yocto/wiki/Schedule)
 
-Backlog view: `https://github.com/users/reboot-required/projects/1`
+[Backlog view](https://github.com/users/reboot-required/projects/1)
