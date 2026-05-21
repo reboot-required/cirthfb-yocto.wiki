@@ -1,53 +1,60 @@
-TBD: Fill in all sections below, Writing "N/A" if a section is not applicable to your project.
-
 ## Overview
 
-TBD: Add your project overview, including goals and motivation. Include at least one block diagram showing all hardware components and interactions.
+**cirthfb** is a Linux framebuffer driver for the Waveshare 2.13" e-ink display HAT (V4), targeting the Raspberry Pi Zero 2W. The project implements a custom out-of-tree kernel module exposing a standard Linux framebuffer interface (`/dev/fb`), a userspace daemon reading system metrics, and a minimal Yocto image that loads everything automatically on boot.
+
+**Goals:**
+- Write a real Linux device driver using the SPI subsystem and framebuffer framework
+- Package the driver and daemon as a custom Yocto layer (`meta-cirthfb`)
+- Create a reproducible, flashable image where the display works out-of-the-box
+
+![alt](https://github.com/reboot-required/cirthfb/blob/main/cirthfb.png)
 
 ## Target Build System
 
-TBD: Mention whether you plan to use buildroot or Yocto.
+The project uses **Yocto** (Poky, with `meta-raspberrypi`) as the primary build system.
 
 ## Hardware Platform
 
-TBD: Mention hardware platform you plan to use. Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms).
+| Component | Details                            |
+|-----------|------------------------------------|
+| SBC       | Raspberry Pi Zero 2W               |
+| Display   | Waveshare 2.13" e-ink HAT V4 (SPI) |
 
-TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
+The Raspberry Pi Zero 2W is supported via the [`meta-raspberrypi`](https://git.yoctoproject.org/meta-raspberrypi) Yocto layer. Waveshare display documentation and reference schematics are available at [Waveshare Wiki — 2.13inch e-Paper HAT](https://www.waveshare.com/wiki/2.13inch_e-Paper_HAT).
 
 ## Open Source Projects Used
 
-TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
+No additional open source projects beyond base Yocto/Buildroot packages are planned. Waveshare reference documentation may be consulted for SPI initialization sequences but no external code will be included directly.
 
-## Previously Discussed Content
+## Previously Discussed Course Content
 
-TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
+The following topics covered in lectures and assignments will be applied in this project:
+
+- **Kernel Modules**
+- **Makefiles**
+- **Kernel Debugging**
 
 ## New Content
 
-TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
+The following topics go beyond what was covered in the course and are central to this project:
+
+- **Linux SPI subsystem**: registering a `spi_driver`, implementing `probe`/`remove`, and performing SPI transfers to communicate with the e-ink display controller
+- **Linux Framebuffer subsystem**: implementing `fb_ops` and registering an `fb_info` structure to expose `/dev/fb` to userspace
+- **Device Tree Overlays**: authoring a `.dts` overlay to declare the SPI device and GPIO pins for the display HAT
+- (**Yocto kernel module packaging**: writing a `.bb` recipe using the `kernel-module` bbclass to build, install and autoload `cirthfb.ko`)
+- (**Yocto systemd service recipe**: packaging `cirthfbd` as a systemd service that starts automatically on boot)
 
 ## Shared Material
 
-TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
+This project is developed exclusively for this course.
 
 ## Source Code Organization
 
-TBD: Modify the content below:
+Yocto repository (including `meta-cirthfb` layer) will be hosted at `https://github.com/reboot-required/cirthfb-yocto`
 
-Buildroot or Yocto Repository will be hosted at [TBD]
-
-ApplicationX code will be hosted in in a repository at [TBD]
-
-We request X additional repositories for application Y and Z.
-
-## Group Overview
-
-TBD: Fill in this section for group projects, delete it for individual projects
-
-### Team project members:
-
-TBD: list members. List high level role in the project for each member
+Kernel module (`cirthfb.ko`) and userspace daemon (`cirthfbd`) source will be hosted at `https://github.com/reboot-required/cirthfb`
 
 ## Schedule Page
 
-TBD: Include link to shared schedule wiki page below.
+Schedule wiki page: `https://github.com/reboot-required/cirthfb-yocto/wiki/Schedule`
+Backlog view: `https://github.com/users/reboot-required/projects/1/views/1`
