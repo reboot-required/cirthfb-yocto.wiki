@@ -30,7 +30,13 @@ Hardware is already available.
 
 ## Open Source Projects Used
 
-No additional open source projects beyond base Yocto/Buildroot packages are planned. Waveshare reference documentation or [Waveshare Git](https://github.com/waveshareteam/e-Paper) may be consulted for SPI initialization sequences but no external code will be included directly.
+## Open Source Projects Used
+
+- [Yocto Project / Poky](https://www.yoctoproject.org/): primary build system used to produce the final flashable image and manage all recipes and layers
+- [meta-raspberrypi](https://git.yoctoproject.org/meta-raspberrypi): Yocto BSP layer providing Raspberry Pi Zero 2W machine configuration, kernel, and bootloader support
+- [meta-openembedded](https://github.com/openembedded/meta-openembedded): collection of additional Yocto layers providing supplementary recipes required by meta-raspberrypi
+
+Waveshare reference documentation or [Waveshare Git](https://github.com/waveshareteam/e-Paper) may be consulted for SPI initialization sequences but no external code will be included directly.
 
 ## Previously Discussed Course Content
 
