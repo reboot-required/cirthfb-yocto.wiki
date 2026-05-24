@@ -30,14 +30,19 @@ Sprint 3 | 🔴 | reboot-required | [Image Recipe & End-to-End Test](https://git
 Sprint 3 | 🔴 | reboot-required | [Documentation & README](https://github.com/reboot-required/cirthfb-yocto/issues/10)
 
 ## Blockers
-| Blocked Ticket | Blocked By |
-|---|---|
-| Userspace Daemon cirthfbd | Framebuffer Subsystem Integration |
-| Text Rendering | Userspace Daemon cirthfbd |
-| Out-of-Tree Module Structure Cleanup | Framebuffer Subsystem Integration |
-| Yocto Environment Setup | Sprint 2 complete |
-| meta-cirthfb Layer | Yocto Environment Setup |
-| Kernel Module Recipe | meta-cirthfb Layer + Out-of-Tree Module Structure Cleanup |
-| Device Tree Overlay Recipe | meta-cirthfb Layer + Device Tree Overlay |
-| cirthfbd Systemd Service Recipe | meta-cirthfb Layer + Userspace Daemon cirthfbd |
-| Documentation & README | Image Recipe & End-to-End Test |
+| Blocked Ticket | Blocked By | Status |
+|---|---|---|
+| SPI Communication | Kernel Module Skeleton | ✔️ Resolved |
+| Static Bitmap Rendering | SPI Communication | ✔️ Resolved |
+| Kernel Debugging & Validation | Static Bitmap Rendering | ✔️ Resolved |
+| Framebuffer Subsystem Integration | Static Bitmap Rendering | ✔️ Resolved |
+| Device Tree Overlay | SPI Communication | ✔️ Resolved |
+| Userspace Daemon cirthfbd | Framebuffer Subsystem Integration | 🔴 Active |
+| Text Rendering | Userspace Daemon cirthfbd | 🔴 Active |
+| Out-of-Tree Module Structure Cleanup | Framebuffer Subsystem Integration | 🔴 Active |
+| Yocto Environment Setup | Sprint 2 complete | 🔴 Active |
+| meta-cirthfb Layer | Yocto Environment Setup | 🔴 Active |
+| Kernel Module Recipe | meta-cirthfb Layer + Out-of-Tree Module Structure Cleanup | 🔴 Active |
+| Device Tree Overlay Recipe | meta-cirthfb Layer + Device Tree Overlay | 🔴 Active |
+| cirthfbd Systemd Service Recipe | meta-cirthfb Layer + Userspace Daemon cirthfbd | 🔴 Active |
+| Documentation & README | Image Recipe & End-to-End Test | 🔴 Active |
