@@ -20,13 +20,13 @@ Sprint 2 | ✔️ | reboot-required | [Framebuffer Subsystem Integration](https:
 Sprint 2 | ✔️ | reboot-required | [Device Tree Overlay](https://github.com/reboot-required/cirthfb-yocto/issues/11)
 Sprint 2 | ✔️ | reboot-required | [Userspace Daemon cirthfbd](https://github.com/reboot-required/cirthfb/issues/5)
 Sprint 2 | ✔️ | reboot-required | [Out-of-Tree Module Structure Cleanup](https://github.com/reboot-required/cirthfb-yocto/issues/3)
-Sprint 3 | ➕ | reboot-required | [Text Rendering](https://github.com/reboot-required/cirthfb/issues/6)
+Sprint 3 | ✔️ | reboot-required | [Text Rendering](https://github.com/reboot-required/cirthfb/issues/6)
 Sprint 3 | ✔️ | reboot-required | [Yocto Environment Setup](https://github.com/reboot-required/cirthfb-yocto/issues/4)
 Sprint 3 | ✔️ | reboot-required | [meta-cirthfb Layer](https://github.com/reboot-required/cirthfb-yocto/issues/5)
 Sprint 3 | ✔️ | reboot-required | [Kernel Module Recipe](https://github.com/reboot-required/cirthfb-yocto/issues/6)
 Sprint 3 | ✔️ | reboot-required | [Device Tree Overlay Recipe](https://github.com/reboot-required/cirthfb-yocto/issues/7)
 Sprint 3 | ✔️ | reboot-required | [Systemd Service Recipe](https://github.com/reboot-required/cirthfb-yocto/issues/8)
-Sprint 3 | ➕ | reboot-required | [Image Recipe & End-to-End Test](https://github.com/reboot-required/cirthfb-yocto/issues/9)
+Sprint 3 | ✔️ | reboot-required | [Image Recipe & End-to-End Test](https://github.com/reboot-required/cirthfb-yocto/issues/9)
 Sprint 3 | ✔️ | reboot-required | [Documentation & README](https://github.com/reboot-required/cirthfb-yocto/issues/10)
 
 ## Blockers
