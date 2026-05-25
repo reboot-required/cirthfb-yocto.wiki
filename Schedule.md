@@ -21,13 +21,13 @@ Sprint 2 | ✔️ | reboot-required | [Device Tree Overlay](https://github.com/r
 Sprint 2 | ✔️ | reboot-required | [Userspace Daemon cirthfbd](https://github.com/reboot-required/cirthfb/issues/5)
 Sprint 2 | ✔️ | reboot-required | [Out-of-Tree Module Structure Cleanup](https://github.com/reboot-required/cirthfb-yocto/issues/3)
 Sprint 3 | ➕ | reboot-required | [Text Rendering](https://github.com/reboot-required/cirthfb/issues/6)
-Sprint 3 | 🔴 | reboot-required | [Yocto Environment Setup](https://github.com/reboot-required/cirthfb-yocto/issues/4)
-Sprint 3 | 🔴 | reboot-required | [meta-cirthfb Layer](https://github.com/reboot-required/cirthfb-yocto/issues/5)
-Sprint 3 | 🔴 | reboot-required | [Kernel Module Recipe](https://github.com/reboot-required/cirthfb-yocto/issues/6)
-Sprint 3 | 🔴 | reboot-required | [Device Tree Overlay Recipe](https://github.com/reboot-required/cirthfb-yocto/issues/7)
-Sprint 3 | 🔴 | reboot-required | [Systemd Service Recipe](https://github.com/reboot-required/cirthfb-yocto/issues/8)
-Sprint 3 | 🔴 | reboot-required | [Image Recipe & End-to-End Test](https://github.com/reboot-required/cirthfb-yocto/issues/9)
-Sprint 3 | 🔴 | reboot-required | [Documentation & README](https://github.com/reboot-required/cirthfb-yocto/issues/10)
+Sprint 3 | ✔️ | reboot-required | [Yocto Environment Setup](https://github.com/reboot-required/cirthfb-yocto/issues/4)
+Sprint 3 | ✔️ | reboot-required | [meta-cirthfb Layer](https://github.com/reboot-required/cirthfb-yocto/issues/5)
+Sprint 3 | ✔️ | reboot-required | [Kernel Module Recipe](https://github.com/reboot-required/cirthfb-yocto/issues/6)
+Sprint 3 | ✔️ | reboot-required | [Device Tree Overlay Recipe](https://github.com/reboot-required/cirthfb-yocto/issues/7)
+Sprint 3 | ✔️ | reboot-required | [Systemd Service Recipe](https://github.com/reboot-required/cirthfb-yocto/issues/8)
+Sprint 3 | ➕ | reboot-required | [Image Recipe & End-to-End Test](https://github.com/reboot-required/cirthfb-yocto/issues/9)
+Sprint 3 | ✔️ | reboot-required | [Documentation & README](https://github.com/reboot-required/cirthfb-yocto/issues/10)
 
 ## Blockers
 | Blocked Ticket | Blocked By | Status |
@@ -42,7 +42,7 @@ Sprint 3 | 🔴 | reboot-required | [Documentation & README](https://github.com/
 | Out-of-Tree Module Structure Cleanup | Framebuffer Subsystem Integration | ✔️ Resolved |
 | Yocto Environment Setup | Sprint 2 complete | ✔️ Resolved |
 | meta-cirthfb Layer | Yocto Environment Setup | ✔️ Resolved |
-| Kernel Module Recipe | meta-cirthfb Layer + Out-of-Tree Module Structure Cleanup | 🔴 Active |
-| Device Tree Overlay Recipe | meta-cirthfb Layer + Device Tree Overlay | 🔴 Active |
-| cirthfbd Systemd Service Recipe | meta-cirthfb Layer + Userspace Daemon cirthfbd | 🔴 Active |
-| Documentation & README | Image Recipe & End-to-End Test | 🔴 Active |
+| Kernel Module Recipe | meta-cirthfb Layer + Out-of-Tree Module Structure Cleanup | ✔️ Resolved |
+| Device Tree Overlay Recipe | meta-cirthfb Layer + Device Tree Overlay | ✔️ Resolved |
+| cirthfbd Systemd Service Recipe | meta-cirthfb Layer + Userspace Daemon cirthfbd | ✔️ Resolved |
+| Documentation & README | Image Recipe & End-to-End Test | ✔️ Resolved |
