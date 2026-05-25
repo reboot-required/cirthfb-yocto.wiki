@@ -61,9 +61,9 @@ This project is developed exclusively for this course.
 
 ## Source Code Organization
 
-Yocto repository (including `meta-cirthfb` layer) will be hosted at `https://github.com/reboot-required/cirthfb-yocto`
+Yocto repository (including `meta-cirthfb` layer) will be hosted at [`https://github.com/reboot-required/cirthfb-yocto`](https://github.com/reboot-required/cirthfb-yocto)
 
-Kernel module (`cirthfb.ko`) and userspace daemon (`cirthfbd`) source will be hosted at `https://github.com/reboot-required/cirthfb`
+Kernel module (`cirthfb.ko`) and userspace daemon (`cirthfbd`) source will be hosted at [`https://github.com/reboot-required/cirthfb`](https://github.com/reboot-required/cirthfb)
 
 ## Group Overview (Developers)
 
