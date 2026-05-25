@@ -11,7 +11,7 @@ Headless embedded systems give little visibility into their own state. cirthfb a
 - Package the driver and daemon as a custom Yocto layer (`meta-cirthfb`)
 - Create a reproducible, flashable image where the display works out-of-the-box
 
-![alt](https://github.com/reboot-required/cirthfb/blob/main/cirthfb.png)
+![alt](https://github.com/reboot-required/cirthfb/blob/main/cirthfb_system_diagram.svg)
 
 ## Target Build System
 
