@@ -16,11 +16,11 @@ Sprint 1 | ✔️ | reboot-required | [Kernel Module Skeleton](https://github.co
 Sprint 1 | ✔️ | reboot-required | [SPI Communication](https://github.com/reboot-required/cirthfb/issues/1)
 Sprint 1 | ✔️ | reboot-required | [Static Bitmap Rendering](https://github.com/reboot-required/cirthfb/issues/2)
 Sprint 1 | ✔️ | reboot-required | [Kernel Debugging & Validation](https://github.com/reboot-required/cirthfb/issues/3)
-Sprint 2 | ❌ | reboot-required | [Framebuffer Subsystem Integration](https://github.com/reboot-required/cirthfb/issues/4)
-Sprint 2 | ❌ | reboot-required | [Device Tree Overlay](https://github.com/reboot-required/cirthfb-yocto/issues/11)
-Sprint 2 | ❌ | reboot-required | [Userspace Daemon cirthfbd](https://github.com/reboot-required/cirthfb/issues/5)
-Sprint 2 | ❌ | reboot-required | [Text Rendering](https://github.com/reboot-required/cirthfb/issues/6)
-Sprint 2 | ❌ | reboot-required | [Out-of-Tree Module Structure Cleanup](https://github.com/reboot-required/cirthfb-yocto/issues/3)
+Sprint 2 | ✔️ | reboot-required | [Framebuffer Subsystem Integration](https://github.com/reboot-required/cirthfb/issues/4)
+Sprint 2 | ✔️ | reboot-required | [Device Tree Overlay](https://github.com/reboot-required/cirthfb-yocto/issues/11)
+Sprint 2 | ✔️ | reboot-required | [Userspace Daemon cirthfbd](https://github.com/reboot-required/cirthfb/issues/5)
+Sprint 2 | ✔️ | reboot-required | [Out-of-Tree Module Structure Cleanup](https://github.com/reboot-required/cirthfb-yocto/issues/3)
+Sprint 3 | ➕ | reboot-required | [Text Rendering](https://github.com/reboot-required/cirthfb/issues/6)
 Sprint 3 | 🔴 | reboot-required | [Yocto Environment Setup](https://github.com/reboot-required/cirthfb-yocto/issues/4)
 Sprint 3 | 🔴 | reboot-required | [meta-cirthfb Layer](https://github.com/reboot-required/cirthfb-yocto/issues/5)
 Sprint 3 | 🔴 | reboot-required | [Kernel Module Recipe](https://github.com/reboot-required/cirthfb-yocto/issues/6)
@@ -37,11 +37,11 @@ Sprint 3 | 🔴 | reboot-required | [Documentation & README](https://github.com/
 | Kernel Debugging & Validation | Static Bitmap Rendering | ✔️ Resolved |
 | Framebuffer Subsystem Integration | Static Bitmap Rendering | ✔️ Resolved |
 | Device Tree Overlay | SPI Communication | ✔️ Resolved |
-| Userspace Daemon cirthfbd | Framebuffer Subsystem Integration | 🔴 Active |
-| Text Rendering | Userspace Daemon cirthfbd | 🔴 Active |
-| Out-of-Tree Module Structure Cleanup | Framebuffer Subsystem Integration | 🔴 Active |
-| Yocto Environment Setup | Sprint 2 complete | 🔴 Active |
-| meta-cirthfb Layer | Yocto Environment Setup | 🔴 Active |
+| Userspace Daemon cirthfbd | Framebuffer Subsystem Integration | ✔️ Resolved |
+| Text Rendering | Userspace Daemon cirthfbd | ✔️ Resolved |
+| Out-of-Tree Module Structure Cleanup | Framebuffer Subsystem Integration | ✔️ Resolved |
+| Yocto Environment Setup | Sprint 2 complete | ✔️ Resolved |
+| meta-cirthfb Layer | Yocto Environment Setup | ✔️ Resolved |
 | Kernel Module Recipe | meta-cirthfb Layer + Out-of-Tree Module Structure Cleanup | 🔴 Active |
 | Device Tree Overlay Recipe | meta-cirthfb Layer + Device Tree Overlay | 🔴 Active |
 | cirthfbd Systemd Service Recipe | meta-cirthfb Layer + Userspace Daemon cirthfbd | 🔴 Active |
