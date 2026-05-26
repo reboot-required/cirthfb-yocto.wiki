@@ -26,5 +26,7 @@ The most important topics I learned from this project were:
 
 - The Linux framebuffer subsystem: `fb_ops`, `register_framebuffer`, and how userspace writes route from `fb_sys_write` through a driver's `fb_write` implementation
 - Device Tree overlay authoring for SPI peripherals and how `compatible` strings connect hardware descriptions to kernel drivers
+
 (Honorable Mention, but not in Video: Yocto `inherit module` for cross-compiling out-of-tree kernel modules and `inherit systemd` for packaging a daemon with automatic startup)
+
 (Honorable Mention, but not in Video:- `devm_` resource management in kernel drivers: managed allocations are released automatically on probe failure or device removal, eliminating manual unwind code)
