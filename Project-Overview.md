@@ -65,9 +65,9 @@ Yocto repository (including `meta-cirthfb` layer) will be hosted at [`https://gi
 
 Kernel module (`cirthfb.ko`) and userspace daemon (`cirthfbd`) source will be hosted at [`https://github.com/reboot-required/cirthfb`](https://github.com/reboot-required/cirthfb)
 
-## Group Overview (Developers)
+## Group Overview (Single Project)
 
-[reboot-required](https://github.com/reboot-required)
+[reboot-required](https://github.com/reboot-required) (Developer)
 
 ## Schedule Pages
 
