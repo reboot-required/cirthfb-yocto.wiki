@@ -2,8 +2,9 @@
 
 This page provides an overview of reboot-required's contribution to the AESD Final Project.
 
-## Google Drive Video Link
-[cirthfb-yocto Demo Video](https://drive.google.com/file/d/12LDXfjjVU_UpYzNIlY83_c1R81iYV6Xt/view?usp=sharing)
+## Video Outline
+
+See [cirthfb-yocto Demo Video](https://drive.google.com/file/d/12LDXfjjVU_UpYzNIlY83_c1R81iYV6Xt/view?usp=sharing)
 
 The video demonstrates:
 
