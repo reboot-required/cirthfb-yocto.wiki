@@ -9,7 +9,6 @@ See [cirthfb-yocto Demo Video](https://drive.google.com/file/d/12LDXfjjVU_UpYzNI
 The video demonstrates:
 
 - The Raspberry Pi Zero 2W with the e-ink display updating automatically
-- The `cirthfb.ko` kernel module: SPI framebuffer driver for the Waveshare 2.13" EPD2in13V4, registered as `/dev/fb1`
 - The `cirthfbd` userspace daemon: reads CPU%, RAM%, temperature, and uptime from `/proc` and renders them to the display every 30 seconds
 - The `meta-cirthfb` Yocto layer filestructure: out-of-tree kernel module recipe, Device Tree overlay, systemd service, and image recipe 
 
